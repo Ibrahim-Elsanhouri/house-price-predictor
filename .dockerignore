@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.git/
+.github/
+.venv/
+venv/
+env/
+notebooks/
+data/raw/
+*.log
+.env
