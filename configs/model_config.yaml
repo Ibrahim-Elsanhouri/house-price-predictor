@@ -1,0 +1,8 @@
+model:
+  name: house_price_predictor        # اسم التجربة في MLflow واسم النموذج المسجل
+  target_variable: price            # اسم عمود الهدف (التنبؤ) داخل ملف CSV
+  best_model: RandomForest          # أحد الخيارات: LinearRegression, RandomForest, GradientBoosting, XGBoost
+  parameters:                       # المعاملات التي تُمرَّر مباشرة إلى النموذج عبر (**params)
+    n_estimators: 100
+    max_depth: 10
+    random_state: 42
